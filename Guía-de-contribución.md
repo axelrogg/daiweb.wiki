@@ -1,6 +1,8 @@
-Primero que nada, gracias por tu interés en contribuir con la página web de la DAI (daiweb) y con la Escuela de Ingeniería Industrial de la Universidad de Vigo.
+Gracias por tu interés en contribuir con la página web de la DAI (daiweb) y con la Escuela de Ingeniería Industrial de la Universidad de Vigo.
 
 ## Primeros pasos
+
+Los pasos a continuación te darán una idea general de cómo preparar tu entorno local para la daiweb y los pasos generales para empezar a contribuir.
 
 ### Notas sobre la compatibilidad
 
@@ -9,8 +11,6 @@ Primero que nada, gracias por tu interés en contribuir con la página web de la
     ejemplo, Ubuntu 22.04.x LTS). Si usas otro sistema operativo como Windows o macOS, es tu responsabilidad encontrar una manera adecuada 
     de adaptar los comandos y configuraciones a tu entorno específico. 
 
-Los pasos a continuación te darán una idea general de cómo preparar tu entorno local para la daiweb y los pasos generales para empezar a contribuir.
-
 ### Instalar NodeJS y Bun
 
 1.  Instala NodeJS siguiendo los pasos de la [página web oficial](https://nodejs.org/en/download) según tu sistema operativo.
@@ -18,7 +18,6 @@ Los pasos a continuación te darán una idea general de cómo preparar tu entorn
     ```bash
     nodejs --version
     ```
-
 
 ### Crear una copia local del repositorio
 

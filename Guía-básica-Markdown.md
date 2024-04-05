@@ -211,6 +211,20 @@ O echa un vistazo a la [guía de estilos](guía_de_estilos.md)
 
 Utiliza imágenes con moderación y favorece capturas de pantalla simples. Esta guía está diseñada en torno a la idea de que el texto simple ayuda a los usuarios a comunicarse mucho más rápidamente, con menos distracción para los lectores y menos pérdida de tiempo para los autores. Sin embargo, muchas veces es muy útil mostrar lo que queremos decir.
 
+### Sintaxis
+
+Similar a los enlaces pero comienzan con ! para denotar una referencia de imagen:
+
+```Markdown
+![diffy the kung fu review cuckoo](http://commondatastorage.googleapis.com/gerrit-static/diffy-w200.png)
+```
+
+Para las imágenes, el texto entre corchetes se incluirá como texto alternativo (*alt text*) para lectores de pantalla.
+
+Las URL de imagen bien formadas que comienzan con https:// y http:// se usarán tal como están escritas para el atributo <img src="...">. Las URL mal formadas se reemplazarán con una referencia de datos rotos: para evitar que los navegadores intenten cargar un destino incorrecto.
+
+Los enlaces relativos y absolutos a archivos de imagen dentro del repositorio Git (como ../images/banner.png) se resuelven durante el renderizado mediante la inserción de la codificación base64 de la imagen utilizando un URI de datos. Solo se admiten los formatos de imagen PNG (.png), JPEG (.jpg o .jpeg), GIF (.gif) y WebP (*.webp) cuando se hacen referencia desde el repositorio Git.
+
 ## Favorece Markdown sobre HTML
 
 Por favor, favorece la sintaxis estándar de Markdown siempre que sea posible y evita los "hacks" de HTML. Si no puedes lograr lo que deseas, reconsidera si realmente lo necesitas. Excepto para tablas grandes, Markdown cubre casi todas las necesidades.
